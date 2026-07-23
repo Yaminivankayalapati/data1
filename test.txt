@@ -1,1 +1,2 @@
 num1=5
+apple is fruit.
